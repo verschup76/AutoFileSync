@@ -1,0 +1,25 @@
+{
+  "Identifier": "Verschup.NINA.Autofilesync",
+  "Name": "Auto File Sync",
+  "Version": "1.0.0.1",
+  "MinimumApplicationVersion": "3.0.0.1",
+  "Author": "Verschup",
+  "Homepage": "",
+  "Repository": "",
+  "License": "MPL-2.0",
+  "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "Tags": [ "sync", "cloud", "backup", "google-drive", "onedrive" ],
+  "Description": "Automatically syncs astrophotography files to local drives, Google Drive and OneDrive",
+  "LongDescription": "Monitors your imaging folder and automatically backs up files to local destinations, Google Drive, and OneDrive. Supports both copy and move operations with configurable cloud credentials.",
+  "Icon": "plugin-icon.png",
+  "IconURL": "plugin-icon.png",
+  "FeaturedImageURL": "plugin-icon.png",
+  "ScreenshotURL": "",
+  "AltScreenshotURL": "",
+  "ChangelogURL": "",
+  "Installer": {
+    "URL": "",
+    "Type": "ARCHIVE",
+    "Checksum": ""
+  }
+}

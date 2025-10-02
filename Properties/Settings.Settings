@@ -1,0 +1,33 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Verschup.NINA.Autofilesync.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="UpdateSettings" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="DefaultNotificationMessage" Type="System.String" Scope="User">
+      <Value Profile="(Default)">This is a notification</Value>
+    </Setting>
+    <Setting Name="LocalSourcePath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\NINA\Images</Value>
+    </Setting>
+    <Setting Name="LocalDestinationPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">D:\Backup\NINA</Value>
+    </Setting>
+    <Setting Name="GoogleDriveFolderPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">NINA/Images</Value>
+    </Setting>
+    <Setting Name="OneDriveFolderPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">NINA/Images</Value>
+    </Setting>
+    <Setting Name="EnableLocalCopy" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="EnableGoogleDrive" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="EnableOneDrive" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
